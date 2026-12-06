@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T01:30:21.140963+05:30",
+  "lastUpdated": "2026-12-06T11:52:53.586774+05:30",
   "instruments": [
     {
       "name": "NIFTY 50",
@@ -34,8 +34,8 @@
     {
       "name": "Silver Futures",
       "ticker": "SI=F",
-      "price": 45.68,
-      "change": -0.53
+      "price": 46.12,
+      "change": 0.43
     }
   ]
 }
