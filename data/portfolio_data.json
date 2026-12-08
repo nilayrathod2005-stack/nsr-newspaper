@@ -1,97 +1,97 @@
 {
-  "lastUpdated": "2026-12-07T12:22:05.215192+05:30",
-  "totalValue": 166575.4,
+  "lastUpdated": "2026-12-08T07:00:14.383027+05:30",
+  "totalValue": NaN,
   "holdings": [
     {
       "ticker": "NIFTYBEES.NS",
       "name": "Nippon India Nifty 50 ETF",
       "quantity": 100,
       "avgCost": 245.0,
-      "currentPrice": 293.4,
-      "dayChange": -0.18,
-      "totalValue": 29340.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 24500.0,
-      "pnl": 4840.0,
-      "pnlPct": 19.76,
-      "weight": 17.61
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "HDFCBANK.NS",
       "name": "HDFC Bank",
       "quantity": 25,
       "avgCost": 1580.0,
-      "currentPrice": 861.4,
-      "dayChange": -0.08,
-      "totalValue": 21535.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 39500.0,
-      "pnl": -17965.0,
-      "pnlPct": -45.48,
-      "weight": 12.93
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "RELIANCE.NS",
       "name": "Reliance Industries",
       "quantity": 10,
       "avgCost": 2450.0,
-      "currentPrice": 1332.2,
-      "dayChange": -0.7,
-      "totalValue": 13322.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 24500.0,
-      "pnl": -11178.0,
-      "pnlPct": -45.62,
-      "weight": 8.0
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "INFY.NS",
       "name": "Infosys",
       "quantity": 30,
       "avgCost": 1420.0,
-      "currentPrice": 1213.4,
-      "dayChange": 3.59,
-      "totalValue": 36402.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 42600.0,
-      "pnl": -6198.0,
-      "pnlPct": -14.55,
-      "weight": 21.85
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "TCS.NS",
       "name": "TCS",
       "quantity": 8,
       "avgCost": 3600.0,
-      "currentPrice": 2638.8,
-      "dayChange": 3.64,
-      "totalValue": 21110.4,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 28800.0,
-      "pnl": -7689.6,
-      "pnlPct": -26.7,
-      "weight": 12.67
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "TATASTEEL.NS",
       "name": "Tata Steel",
       "quantity": 50,
       "avgCost": 135.0,
-      "currentPrice": 162.0,
-      "dayChange": 0.06,
-      "totalValue": 8100.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 6750.0,
-      "pnl": 1350.0,
-      "pnlPct": 20.0,
-      "weight": 4.86
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     },
     {
       "ticker": "HINDALCO.NS",
       "name": "Hindalco Industries",
       "quantity": 40,
       "avgCost": 520.0,
-      "currentPrice": 919.15,
-      "dayChange": 1.28,
-      "totalValue": 36766.0,
+      "currentPrice": NaN,
+      "dayChange": NaN,
+      "totalValue": NaN,
       "totalCost": 20800.0,
-      "pnl": 15966.0,
-      "pnlPct": 76.76,
-      "weight": 22.07
+      "pnl": NaN,
+      "pnlPct": NaN,
+      "weight": 0
     }
   ],
   "correlationLabels": [
@@ -108,63 +108,63 @@
       1.0,
       0.685,
       0.527,
-      0.357,
-      0.32,
-      0.465,
-      0.37
+      0.366,
+      0.329,
+      0.466,
+      0.374
     ],
     [
       0.685,
       1.0,
       0.345,
-      0.336,
-      0.172,
-      0.233,
-      0.238
+      0.342,
+      0.176,
+      0.234,
+      0.239
     ],
     [
       0.527,
       0.345,
       1.0,
-      0.094,
-      0.129,
-      0.438,
-      0.259
-    ],
-    [
-      0.357,
-      0.336,
-      0.094,
-      1.0,
-      0.76,
       0.102,
-      0.155
+      0.137,
+      0.439,
+      0.263
     ],
     [
-      0.32,
-      0.172,
-      0.129,
-      0.76,
-      1.0,
-      -0.018,
-      0.047
-    ],
-    [
-      0.465,
-      0.233,
-      0.438,
+      0.366,
+      0.342,
       0.102,
-      -0.018,
       1.0,
-      0.612
+      0.754,
+      0.102,
+      0.146
     ],
     [
-      0.37,
-      0.238,
-      0.259,
-      0.155,
-      0.047,
-      0.612,
+      0.329,
+      0.176,
+      0.137,
+      0.754,
+      1.0,
+      -0.02,
+      0.036
+    ],
+    [
+      0.466,
+      0.234,
+      0.439,
+      0.102,
+      -0.02,
+      1.0,
+      0.613
+    ],
+    [
+      0.374,
+      0.239,
+      0.263,
+      0.146,
+      0.036,
+      0.613,
       1.0
     ]
   ]
