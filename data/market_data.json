@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T10:52:56.765672+05:30",
+  "lastUpdated": "2026-12-13T09:30:58.862697+05:30",
   "instruments": [
     {
       "name": "NIFTY 50",
@@ -22,8 +22,8 @@
     {
       "name": "Hindalco (Aluminium Proxy)",
       "ticker": "HINDALCO.NS",
-      "price": NaN,
-      "change": NaN
+      "price": 905.45,
+      "change": -0.54
     },
     {
       "name": "Gold Futures",
