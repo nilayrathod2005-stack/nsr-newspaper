@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-17T23:15:24.101391+05:30",
+  "lastUpdated": "2026-12-18T09:55:57.157742+05:30",
   "instruments": [
     {
       "name": "NIFTY 50",
       "ticker": "^NSEI",
-      "price": 25660.25,
-      "change": -0.03
+      "price": 25647.75,
+      "change": -0.05
     },
     {
       "name": "SENSEX",
       "ticker": "^BSESN",
-      "price": 83527.41,
-      "change": -0.01
+      "price": 83261.47,
+      "change": -0.39
     },
     {
       "name": "USD/INR",
       "ticker": "USDINR=X",
-      "price": 92.28,
-      "change": 0.3
+      "price": 92.29,
+      "change": 0.21
     },
     {
       "name": "Hindalco (Aluminium Proxy)",
       "ticker": "HINDALCO.NS",
-      "price": 914.15,
-      "change": -1.17
+      "price": 928.75,
+      "change": 0.41
     },
     {
       "name": "Gold Futures",
       "ticker": "GC=F",
-      "price": 3717.8,
-      "change": 2.17
+      "price": 3692.0,
+      "change": 1.46
     },
     {
       "name": "Silver Futures",
       "ticker": "SI=F",
-      "price": 43.62,
-      "change": 5.41
+      "price": 42.92,
+      "change": 3.72
     }
   ]
 }
