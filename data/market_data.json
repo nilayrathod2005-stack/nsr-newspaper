@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T10:18:01.138090+05:30",
+  "lastUpdated": "2026-12-27T23:22:02.302701+05:30",
   "instruments": [
     {
       "name": "NIFTY 50",
@@ -28,14 +28,14 @@
     {
       "name": "Gold Futures",
       "ticker": "GC=F",
-      "price": 3646.7,
-      "change": 0.78
+      "price": 3651.5,
+      "change": 0.91
     },
     {
       "name": "Silver Futures",
       "ticker": "SI=F",
-      "price": 42.42,
-      "change": 2.32
+      "price": 42.81,
+      "change": 3.25
     }
   ]
 }
