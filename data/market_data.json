@@ -1,29 +1,29 @@
 {
-  "lastUpdated": "2026-12-31T00:40:08.520531+05:30",
+  "lastUpdated": "2026-12-31T10:58:39.769134+05:30",
   "instruments": [
     {
       "name": "NIFTY 50",
       "ticker": "^NSEI",
-      "price": 25274.85,
-      "change": -0.46
+      "price": 25115.65,
+      "change": 0.15
     },
     {
       "name": "SENSEX",
       "ticker": "^BSESN",
-      "price": 82181.98,
-      "change": -0.41
+      "price": 81552.01,
+      "change": 0.01
     },
     {
       "name": "USD/INR",
       "ticker": "USDINR=X",
-      "price": 93.68,
-      "change": 0.19
+      "price": 93.77,
+      "change": 0.21
     },
     {
       "name": "Hindalco (Aluminium Proxy)",
       "ticker": "HINDALCO.NS",
-      "price": NaN,
-      "change": NaN
+      "price": 917.15,
+      "change": 4.81
     }
   ]
 }
